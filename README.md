@@ -1,4 +1,4 @@
-# aether-devops-lab
+# aether
 
 Single-node, zero-budget DevOps platform lab. Rootless Podman supervised by systemd quadlets,
 a private forge, a gated CI pipeline, and encrypted off-box backups. Every public commit here
